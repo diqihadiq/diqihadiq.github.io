@@ -40,6 +40,17 @@
     .more-experience .when-open, .more-experience[open] .when-closed { display: none; }
     .more-experience[open] .when-open { display: inline; }
     .more-experience[open] summary .bi { display: inline-block; transform: rotate(180deg); }
+    .resume-item .training-note { font-size: 14px; opacity: .7; margin-bottom: 16px; }
+    .resume-item .training-list { list-style: none; padding: 0; margin: 0; }
+    .resume-item .training-list li { display: grid; grid-template-columns: 56px 1fr; column-gap: 12px; margin: 0; padding: 12px 0; border-top: 1px solid rgba(128, 128, 128, .25); }
+    .training-list .training-year { font-weight: 600; opacity: .7; font-variant-numeric: tabular-nums; }
+    .training-list strong { display: block; line-height: 1.4; }
+    .training-list div span { display: block; font-size: 14px; opacity: .7; }
+    .resume-side .skill-bars { list-style: none; padding: 0; }
+    .resume-side .skill-bars li { margin: 0 0 18px; }
+    .skill-bar-head { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; margin-bottom: 8px; }
+    .skill-bar { height: 8px; border-radius: 999px; overflow: hidden; background: rgba(128, 128, 128, .25); }
+    .skill-bar span { display: block; height: 100%; border-radius: inherit; background: var(--default-color); }
   </style>
 </head>
 
@@ -63,6 +74,7 @@
       <div class="social-links text-center">
         <a href="https://x.com/diqirimtuhan" class="twitter"><i class="bi bi-twitter-x"></i></a>
         <a href="https://www.instagram.com/05.30am/" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://threads.com/@05.30am" class="threads"><i class="bi bi-threads"></i></a>
         <a href="https://github.com/diqihadiq/"><i class="bi bi-github"></i></a>
         <a href="https://www.linkedin.com/in/diqihadiq/" class="linkedin"><i class="bi bi-linkedin"></i></a>
       </div>
@@ -315,10 +327,10 @@ adaptable individual who enjoys learning new things quickly and facing new chall
                 <div class="skill-item">
                   <div class="d-flex justify-content-between align-items-center">
                     <h4>Social Media Management</h4>
-                    <span class="skill-percentage">75%</span>
+                    <span class="skill-percentage">80%</span>
                   </div>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                   </div>
                   <div class="skill-tooltip">Proficient in managing and growing social media accounts across multiple platforms with a focus on engagement and brand consistency.</div>
                 </div>
@@ -326,10 +338,10 @@ adaptable individual who enjoys learning new things quickly and facing new chall
                 <div class="skill-item">
                   <div class="d-flex justify-content-between align-items-center">
                     <h4>Web Developer</h4>
-                    <span class="skill-percentage">70%</span>
+                    <span class="skill-percentage">80%</span>
                   </div>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                   </div>
                   <div class="skill-tooltip">Intermediate knowledge of website creation and management using Blogger and other CMS platforms, including custom domain configuration, basic HTML/CSS?Javascript styling, technical SEO setup, and Google Analytics integration.</div>
                 </div>
@@ -437,25 +449,64 @@ adaptable individual who enjoys learning new things quickly and facing new chall
 
               <div class="mt-4">
                 <h3>Soft Skills</h3>
-                <ul>
-                  <li>Public Speaking</li>
-                  <li>Problem Solving</li>
-                  <li>Team Management</li>
-                  <li>Adaptability</li>
-                  <li>Fast Learning</li>
-                  <li>Flexibility</li>
-                  <li>Creativity</li>
+                <ul class="skill-bars">
+                  <li>
+                    <div class="skill-bar-head"><span>Public Speaking</span><span>85%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 85%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Problem Solving</span><span>90%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 90%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Team Management</span><span>80%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 80%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Adaptability</span><span>90%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 90%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Fast Learning</span><span>90%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 90%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Flexibility</span><span>85%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 85%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Creativity</span><span>85%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 85%"></span></div>
+                  </li>
                 </ul>
               </div>
               <div class="mt-4">
                 <h3>Hard Skills</h3>
-                <ul>
-                  <li>Microsoft Office Suite</li>
-                  <li>Hospitality</li>
-                  <li>Social Media Management</li>
-                  <li>Website Development</li>
-                  <li>English Language (B2)</li>
-                  <li>Graphic Design</li>
+                <ul class="skill-bars">
+                  <li>
+                    <div class="skill-bar-head"><span>Microsoft Office Suite</span><span>85%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 85%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Hospitality</span><span>80%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 80%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Social Media Management</span><span>80%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 80%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Website Development</span><span>80%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 80%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>English Language (B2)</span><span>75%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 75%"></span></div>
+                  </li>
+                  <li>
+                    <div class="skill-bar-head"><span>Graphic Design</span><span>75%</span></div>
+                    <div class="skill-bar" aria-hidden="true"><span style="width: 75%"></span></div>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -587,16 +638,44 @@ adaptable individual who enjoys learning new things quickly and facing new chall
               <h3><i class="bi bi-journal-check me-2"></i>Non-Formal Education &amp; Training</h3>
 
               <div class="resume-item">
-                <ul>
-                  <li><strong>Academic Writing</strong> (2025), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>Career Preparation Training</strong> (2025), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>Information and Computer Technology</strong> (2024), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>Diplomatic Course</strong> (2024), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>Table Manner Workshop</strong> (2024), Hotel Tentrem Yogyakarta. Certificate.</li>
-                  <li><strong>Public Speaking Soft Skills Training</strong> (2023), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>Intensive Al-Islam Course (KIAI)</strong> (2023), LPPI UMY. Certificate.</li>
-                  <li><strong>Achievement Motivation Training</strong> (2022), International Relations Study Program, UMY. Certificate.</li>
-                  <li><strong>English Program</strong> (2021), Big Ben Course. Certificate.</li>
+                <p class="training-note">All programs below include a certificate.</p>
+                <ul class="training-list">
+                  <li>
+                    <span class="training-year">2025</span>
+                    <div><strong>Academic Writing</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2025</span>
+                    <div><strong>Career Preparation Training</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2024</span>
+                    <div><strong>Information and Computer Technology</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2024</span>
+                    <div><strong>Diplomatic Course</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2024</span>
+                    <div><strong>Table Manner Workshop</strong><span>Hotel Tentrem Yogyakarta</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2023</span>
+                    <div><strong>Public Speaking Soft Skills Training</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2023</span>
+                    <div><strong>Intensive Al-Islam Course (KIAI)</strong><span>LPPI UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2022</span>
+                    <div><strong>Achievement Motivation Training</strong><span>International Relations Study Program, UMY</span></div>
+                  </li>
+                  <li>
+                    <span class="training-year">2021</span>
+                    <div><strong>English Program</strong><span>Big Ben Course</span></div>
+                  </li>
                 </ul>
               </div>
 
